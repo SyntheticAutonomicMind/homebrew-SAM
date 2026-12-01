@@ -1,8 +1,8 @@
 class Clio < Formula
   desc "Command Line Intelligence Orchestrator - Terminal-native AI coding assistant"
   homepage "https://github.com/SyntheticAutonomicMind/CLIO"
-  url "https://github.com/SyntheticAutonomicMind/CLIO/releases/download/20261128.1/clio-20261128.1.tar.gz"
-  sha256 "829e5de80d042e4d05af8429cb41e6bf22134a58473225380257c869bc83d8cb"
+  url "https://github.com/SyntheticAutonomicMind/CLIO/releases/download/20261201.1/clio-20261201.1.tar.gz"
+  sha256 "a3640b366d36aaa2f3018394518cc622cab0130dc4935a2ef8bee4e3ebe6fe37"
   license "GPL-3.0"
 
   depends_on "perl"
