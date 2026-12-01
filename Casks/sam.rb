@@ -2,8 +2,8 @@
 # SPDX-FileCopyrightText: Copyright (c) 2025 Andrew Wyatt (Fewtarius)
 
 cask "sam" do
-  version "20261201.1"
-  sha256 "ad54bdf2f6bc18f7e65ed8f8e095a32438895633460a628d809aef893b6ab636"
+  version "20261201.2"
+  sha256 "94965ab3735112cddef7f7e50c091967425f97a6d1a3fdb16c08e1d5a8e6c188"
 
   url "https://github.com/SyntheticAutonomicMind/SAM/releases/download/#{version}/SAM-#{version}.dmg",
       verified: "github.com/SyntheticAutonomicMind/SAM/"
