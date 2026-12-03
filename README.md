@@ -133,4 +133,5 @@ Each tool maintains its own license. See individual repositories for details.
 
 **Repository:** https://github.com/SyntheticAutonomicMind/homebrew  
 **Maintained by:** SyntheticAutonomicMind  
+**Discussions:** https://github.com/orgs/SyntheticAutonomicMind/discussions  
 **Last updated:** 2026-02-01
